@@ -1,2 +1,8 @@
-MusicPlayer2/MusicPlayer2.rc text working-tree-encoding=UTF-16LE-BOM eol=CRLF
+MagixPlayer/MagixPlayer.rc text working-tree-encoding=UTF-16LE-BOM eol=CRLF
 scintilla/win32/ScintRes.rc text working-tree-encoding=UTF-16LE-BOM eol=CRLF
+MagixPlayer/AudioTag.cpp -text whitespace=cr-at-eol
+MagixPlayer/Player.cpp -text whitespace=cr-at-eol
+MagixPlayer/resource.h -text whitespace=cr-at-eol
+CMakeLists.txt text eol=lf
+*.cmake text eol=lf
+build_portable.bat text eol=crlf

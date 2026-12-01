@@ -63,7 +63,7 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <AdditionalLibraryDirectories>$(VCInstallDir)UnitTest\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
-      <AdditionalDependencies>../MusicPlayer2/x64/$(ConfigurationName)/*.obj;../MusicPlayer2/bass_x64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>../MagixPlayer/x64/$(ConfigurationName)/*.obj;../MagixPlayer/bass_x64.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
@@ -78,7 +78,7 @@
     <Link>
       <SubSystem>Windows</SubSystem>
       <AdditionalLibraryDirectories>$(VCInstallDir)UnitTest\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
-      <AdditionalDependencies>../MusicPlayer2/$(ConfigurationName)/*.obj;../MusicPlayer2/bass.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>../MagixPlayer/$(ConfigurationName)/*.obj;../MagixPlayer/bass.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
@@ -93,7 +93,7 @@
     <ClCompile Include="unittest1.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\MusicPlayer2\MusicPlayer2.vcxproj">
+    <ProjectReference Include="..\MagixPlayer\MagixPlayer.vcxproj">
       <Project>{dfd1e633-a714-4e99-bc49-1d55ed66a6b7}</Project>
     </ProjectReference>
   </ItemGroup>

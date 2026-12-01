@@ -33,11 +33,11 @@ jobs:
       - name: 编译
         run: msbuild -t:Build '-p:Configuration=Release;platform=x64' -m:4
       - name: 复制文件到 Release 文件夹
-        run: cp -R ./MusicPlayer2/language/ ./x64/Release/
+        run: cp -R ./MagixPlayer/language/ ./x64/Release/
       - name: 上传文件
         uses: actions/upload-artifact@v4
         with:
-          name: MusicPlayer2.x64
+          name: MagixPlayer.x64
           path: |
             ./x64/Release/*.exe
             ./x64/Release/*.dll
@@ -45,12 +45,12 @@ jobs:
       - name: 打包其他文件
         run: |
           cd x64/Release
-          7z a -mx9 '../../MusicPlayer2.x64.other.7z' '-x!*.exe' '-x!*.dll' './*'
+          7z a -mx9 '../../MagixPlayer.x64.other.7z' '-x!*.exe' '-x!*.dll' './*'
       - name: 上传其他文件
         uses: actions/upload-artifact@v4
         with:
-          name: MusicPlayer2.x64.other
-          path: ./MusicPlayer2.x64.other.7z
+          name: MagixPlayer.x64.other
+          path: ./MagixPlayer.x64.other.7z
   build-x86:
     runs-on: windows-latest
     steps:
@@ -76,11 +76,11 @@ jobs:
       - name: 编译
         run: msbuild -t:Build '-p:Configuration=Release;platform=x86' -m:4
       - name: 复制文件到 Release 文件夹
-        run: cp -R ./MusicPlayer2/language/ ./Release/
+        run: cp -R ./MagixPlayer/language/ ./Release/
       - name: 上传文件
         uses: actions/upload-artifact@v4
         with:
-          name: MusicPlayer2.x86
+          name: MagixPlayer.x86
           path: |
             ./Release/*.exe
             ./Release/*.dll
@@ -88,9 +88,9 @@ jobs:
       - name: 打包其他文件
         run: |
           cd Release
-          7z a -mx9 './../MusicPlayer2.x86.other.7z' '-x!*.exe' '-x!*.dll' './*'
+          7z a -mx9 './../MagixPlayer.x86.other.7z' '-x!*.exe' '-x!*.dll' './*'
       - name: 上传其他文件
         uses: actions/upload-artifact@v4
         with:
-          name: MusicPlayer2.x86.other
-          path: ./MusicPlayer2.x86.other.7z
+          name: MagixPlayer.x86.other
+          path: ./MagixPlayer.x86.other.7z

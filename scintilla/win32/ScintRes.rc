@@ -31,7 +31,7 @@ BEGIN
             VALUE    "LegalCopyright",    "Copyright 1998-2012 by Neil Hodgson\0"
             VALUE    "OriginalFilename",    "Scintilla.DLL\0"
             VALUE    "ProductName",    "Scintilla\0"
-            VALUE    "ProductVersion",    VERSION_SCINTILLA " for MusicPlayer2\0"
+            VALUE    "ProductVersion",    VERSION_SCINTILLA " for MagixPlayer\0"
         END
     END
 END

@@ -1,7 +1,7 @@
 #include "stdafx.h"
 #include "CppUnitTest.h"
-#include "../MusicPlayer2/Define.h"
-#include "../MusicPlayer2/Common.h"
+#include "../MagixPlayer/Define.h"
+#include "../MagixPlayer/Common.h"
 
 using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 

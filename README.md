@@ -1,26 +1,14 @@
 **简体中文 | [English](./README_en-us.md)**
 
-<a href="https://hellogithub.com/repository/zhongyang219/MusicPlayer2" target="_blank"><img src="https://api.hellogithub.com/v1/widgets/recommend.svg?rid=1ad354e5ab404301919665ac7973cd07&claim_uid=CeVqou2T1dIvfQP&theme=neutral" alt="Featured｜HelloGitHub" style="width: 250px; height: 54px;" width="250" height="54" /></a>
+# MagixPlayer 简介
 
-# MusicPlayer2 简介
-
-MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BASS和FFMpeg）。播放器支持大部分常见的音频格式。
+MagixPlayer是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BASS和FFMpeg）。播放器支持大部分常见的音频格式。
 
 # 相关链接：
 
-请[点击此处](https://github.com/zhongyang219/MusicPlayer2/releases)下载MusicPlayer2的最新版本。
+请[点击此处](https://github.com/qjxmgs/MagixPlayer/releases)下载MagixPlayer的最新版本。
 
-国内备用下载链接：[百度网盘下载](https://pan.baidu.com/s/1i5QNwFF)
-
-MusicPlayer2依赖于Microsoft Visual C++ 运行环境，如果程序启动时提示“找不到MSVC\*.dll”，请点击以下链接下载并安装Microsoft Visual C++ 运行环境。
-
-[最新支持的 Visual C++ 可再发行程序包下载 | Microsoft Docs](https://docs.microsoft.com/zh-CN/cpp/windows/latest-supported-vc-redist?view=msvc-170)
-
-若使用 [Scoop](https://github.com/ScoopInstaller/Scoop) 作为包管理的用户，目前 MusicPlayer2 的安装包已加入 Scoop 官方 [Extras](https://github.com/ScoopInstaller/Extras) 仓库进行维护，可通过以下 Powershell 命令进行安装：
-
-```pwsh
-scoop install extras/musicplayer2
-```
+解压 Windows x64 便携包后运行 `MagixPlayer.exe`。便携包自带 Visual C++ / MFC 运行库，配置默认保存在程序目录。FFmpeg 播放内核可单独安装。
 
 # 主要特性
 
@@ -46,7 +34,7 @@ scoop install extras/musicplayer2
 
 # 使用说明
 
-**[点击这里](https://github.com/zhongyang219/MusicPlayer2/wiki)查看说明文档。**
+**[上游使用说明](https://github.com/zhongyang219/MusicPlayer2/wiki)**
 
 # 截图
 
@@ -118,11 +106,11 @@ Windows 10 搜索框显示歌词▼
 
 # 更新日志
 
-**[点击此处查看更新日志](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log.md)**
+**[点击此处查看更新日志](https://github.com/qjxmgs/MagixPlayer/blob/master/Documents/update_log.md)**
 
 # 开发环境部署
 
-MusicPlayer2仅支持Windows系统下开发和运行。要编译MusicPlayer2的源代码，需要安装Visual Studio 2022，安装时选择C++开发环境，并且必须勾选MFC。
+安装 Visual Studio 2022 的 C++ 桌面开发工具、Windows SDK 和 x86/x64 MFC 组件，并将 CMake 3.24 以上版本和 Ninja 加入 `PATH`。在仓库根目录运行 `build_portable.bat`，生成的 x64 Release ZIP 位于 `build-msvc-x64/packages/`。脚本会校验并提取匹配版本的 x64 音频依赖。
 
-安装好Visual Studio 2022之后打开解决方案文件`MusicPlayer2.sln`编译运行即可。
+也可以打开 `MagixPlayer.sln`，使用 Visual Studio 构建。
 

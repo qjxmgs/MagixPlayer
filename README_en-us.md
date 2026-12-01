@@ -1,26 +1,14 @@
 **[简体中文](./README.md) | English**
 
-<a href="https://hellogithub.com/repository/zhongyang219/MusicPlayer2" target="_blank"><img src="https://api.hellogithub.com/v1/widgets/recommend.svg?rid=1ad354e5ab404301919665ac7973cd07&claim_uid=CeVqou2T1dIvfQP&theme=neutral" alt="Featured｜HelloGitHub" style="width: 250px; height: 54px;" width="250" height="54" /></a>
+# MagixPlayer Introduction
 
-# MusicPlayer2 Introduction
-
-MusicPlayer2 is a powerful local music player software designed to provide users with the best local music playback experience. It integrates a wide range of features including lyric display, karaoke-style lyric rendering, online lyric downloading, lyric editing, song tag recognition, album cover display, online album cover downloading, spectrum analysis, audio effect settings, taskbar thumbnail controls, theme colors, format conversion, and more. The player also offers highly customizable interface layouts and supports multiple playback kernels (BASS and FFMpeg). It is compatible with most common audio formats.
+MagixPlayer is a powerful local music player software designed to provide users with the best local music playback experience. It integrates a wide range of features including lyric display, karaoke-style lyric rendering, online lyric downloading, lyric editing, song tag recognition, album cover display, online album cover downloading, spectrum analysis, audio effect settings, taskbar thumbnail controls, theme colors, format conversion, and more. The player also offers highly customizable interface layouts and supports multiple playback kernels (BASS and FFMpeg). It is compatible with most common audio formats.
 
 # Related Links
 
-Please [click here](https://github.com/zhongyang219/MusicPlayer2/releases)to download the latest version of MusicPlayer2.
+Please [click here](https://github.com/qjxmgs/MagixPlayer/releases) to download the latest version of MagixPlayer.
 
-Alternate link: Download from [Baidu Netdisk](https://pan.baidu.com/s/1i5QNwFF)
-
-MusicPlayer2 relies on the Microsoft Visual C++ runtime environment. If the program prompts "Cannot find MSVC\*.dll" when the program starts, please click the link below to download and install the Microsoft Visual C++ runtime environment.
-
-[Latest supported Visual C++ Redistributable downloads | Microsoft Docs](https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
-
-If you are using [Scoop](https://github.com/ScoopInstaller/Scoop) as a package manager, the MusicPlayer2 installation package is now added to the Scoop official [Extras](https://github.com/ScoopInstaller) repository for maintenance. You can install MusicPlayer2 with the following Powershell command:
-
-```pwsh
-scoop install extras/musicplayer2
-```
+Extract the Windows x64 portable ZIP and run `MagixPlayer.exe`. The ZIP includes the Visual C++ and MFC runtimes and saves settings in the application directory by default. The FFmpeg playback engine is available separately.
 
 # Main Features
 
@@ -56,7 +44,7 @@ You have the following ways to open and play a song:
 
 # Instructions for use
 
-**[Click here](https://github.com/zhongyang219/MusicPlayer2/wiki) to view the documentation (Only Chinese Available).**
+**[Upstream usage guide](https://github.com/zhongyang219/MusicPlayer2/wiki) (Chinese).**
 
 # Screen shoots
 
@@ -128,10 +116,10 @@ Option settings - General Settings▼
 
 # Update log
 
-**[Click here to view the update log.](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log_en-us.md)**
+**[Click here to view the update log.](https://github.com/qjxmgs/MagixPlayer/blob/master/Documents/update_log_en-us.md)**
 
 # Development Environment Setup
 
-MusicPlayer2 only supports development and operation on Windows systems. To compile the source code of MusicPlayer2, you need to install Visual Studio 2022. During installation, select the C++ development environment, and you must check the option for MFC.
+Install Visual Studio 2022 with Desktop Development with C++, the Windows SDK, and the x86/x64 MFC component. Add CMake 3.24 or later and Ninja to `PATH`. Run `build_portable.bat` from the repository root. The x64 Release ZIP is written to `build-msvc-x64/packages/`. The script verifies and extracts the matching x64 audio dependencies.
 
-After installing Visual Studio 2022, open the solution file `MusicPlayer2.sln`, compile it, and run the project.
+You can also open `MagixPlayer.sln` to build with Visual Studio.

@@ -1,6 +1,6 @@
 **[简体中文](./update_log.md) | English**
 
-# MusicPlayer2 Update log
+# MagixPlayer Update log
 
 ## V2.78 (2025/12/27)
 
@@ -131,7 +131,7 @@ This update fixed several issues since version 2.77. No new features added.
 
 **Update Note:**
 
-* After version 2.77, the translation files are stored in the "language" directory. When updating, please make sure to copy the language directory to the MusicPlayer2 directory as well.
+* After version 2.77, the translation files are stored in the "language" directory. When updating, please make sure to copy the language directory to the MagixPlayer directory as well.
 
 * The layout of the controls in the Option Settings dialog has changed since version 2.77, this is to ensure that the text is fully displayed in different languages.
 
